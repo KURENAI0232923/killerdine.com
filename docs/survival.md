@@ -14,7 +14,7 @@ title: 鱼之大陆（生存服）
 
 鱼之大陆没有末地维度。
 
-输入 /spawn 可以回到生存服的主城，也就是鱼之乡。
+输入 <span style="color:#858585">/spawn</span> 可以回到生存服的主城，也就是鱼之乡。
 
 <img src="/images/survival/image2.png" style="width:5.77222in;height:5.73348in" alt="descript" />
 
@@ -78,11 +78,11 @@ title: 鱼之大陆（生存服）
 
 热心肠的烧烤师傅，它可以帮忙加工你的食物！
 
-## ~~远古海洋学家~~
+## ~~<span style="color:#858585">远古海洋学家</span>~~
 
 <img src="/images/survival/image12.png" style="width:0.8125in;height:1.04167in" alt="descript" />
 
-~~活了很久而且似乎失去了记忆的奇怪村民，不管怎样，他热衷于收集古老的遗物，可以用钓鱼获得的**远古垂钓纹样陶片**获取远古时期杀丁鱼之神留下的钓鱼稀有物品！~~
+~~<span style="color:#858585">活了很久而且似乎失去了记忆的奇怪村民，不管怎样，他热衷于收集古老的遗物，可以用钓鱼获得的</span><span style="color:#858585">远古垂钓纹样陶片</span><span style="color:#858585">获取远古时期杀丁鱼之神留下的钓鱼稀有物品！</span>~~
 
 ## 建材商人
 

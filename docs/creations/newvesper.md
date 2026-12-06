@@ -46,13 +46,13 @@ title: 新苍夕
 </tbody>
 </table>
 
-*“苍白的夕阳在这升起。”*
+*<span style="color:#858585">“苍白的夕阳在这升起。”</span>*
 
 ## 背景设定
 
-[ 在UEE的新苍夕 ]（编写中）
+<span style="color:#858585">[ 在UEE的新苍夕 ]（编写中）</span>
 
-[ 苍夕工业介绍 ]（编写中）
+<span style="color:#858585">[ 苍夕工业介绍 ]（编写中）</span>
 
 ## 简介
 
@@ -80,10 +80,10 @@ G1，“原点”站，正式名称苍夕一号综合站（Origo Station），�
 
 由衷感谢以下玩家对新苍夕建设做出的贡献：
 
-协助实装：*Hikari_Error404*
+协助实装：<span style="color:#858585">Hikari_Error404</span>*
 
-协助设计：*KURE_NAI0*
+协助设计：<span style="color:#858585">KURE_NAI0</span>*
 
 **UEE是United Empire of Earth即游戏《星际公民》（Star Citizen）中的“地球联合帝国”，也是这份文档整套背景的出处；新苍夕、苍夕工业（CVI）、苍夕站和 G1“ 原点”站是原创；建筑实装在 Minecraft 服务器上，因此文档里并存设定纪年（2852、2951、2956）与建造日期（2026 年 11 月）两套时间。*
 
-*该页面作者为：Lynunct_*
+*<span style="color:#858585">该页面作者为：Lynunct_</span>_*
