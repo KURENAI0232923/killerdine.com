@@ -2,9 +2,9 @@
 title: 特殊合成表
 ---
 
-<img src="/images/recipes/image1.png" style="width:5.77222in;height:1.14803in" alt="descript" />
-
 # 特殊合成表！
+
+<img src="/images/recipes/image1.png" style="width:5.77222in;height:1.14803in" alt="descript" />
 
 <img src="/images/recipes/image2.png" style="width:0.66667in;height:0.66667in" alt="descript" />
 

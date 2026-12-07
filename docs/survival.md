@@ -2,13 +2,13 @@
 title: 鱼之大陆（生存服）
 ---
 
-<img src="/images/survival/image1.png" style="width:5.77222in;height:1.14803in" alt="descript" />
-
 # 鱼之大陆（生存服）
+
+<img src="/images/survival/image1.png" style="width:5.77222in;height:1.14803in" alt="descript" />
 
 # 生存服是什么？
 
-杀丁鱼之神眷顾的神之土地...
+> 杀丁鱼之神眷顾的神之土地...
 
 鱼之大陆是经过全地形改造的特殊大地图，拥有许多群系和美丽的景色，地底下有矿洞和资源分布，可以正常生存。
 

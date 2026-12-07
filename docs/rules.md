@@ -2,9 +2,9 @@
 title: 服务器规则
 ---
 
-<img src="/images/rules/image1.png" style="width:5.77222in;height:1.14803in" alt="descript" />
-
 # 这里是服务器规则！
+
+<img src="/images/rules/image1.png" style="width:5.77222in;height:1.14803in" alt="descript" />
 
 <img src="/images/rules/image2.png" style="width:0.66667in;height:0.66667in" alt="descript" />
 

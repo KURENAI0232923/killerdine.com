@@ -2,9 +2,9 @@
 title: 常用指令
 ---
 
-<img src="/images/commands/image1.png" style="width:5.77222in;height:1.14803in" alt="" />
-
 # 服务器常用指令！
+
+<img src="/images/commands/image1.png" style="width:5.77222in;height:1.14803in" alt="" />
 
 <img src="/images/commands/image2.png" style="width:0.66667in;height:0.66667in" alt="" />
 

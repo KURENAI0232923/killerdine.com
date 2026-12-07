@@ -2,9 +2,9 @@
 title: 公用机器与地标
 ---
 
-<img src="/images/machines/image1.png" style="width:5.77222in;height:1.14803in" alt="" />
-
 # 公用机器和地标！
+
+<img src="/images/machines/image1.png" style="width:5.77222in;height:1.14803in" alt="" />
 
 <img src="/images/machines/image2.png" style="width:0.66667in;height:0.66667in" alt="" />
 
