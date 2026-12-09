@@ -8,15 +8,13 @@ export default defineConfig({
   head: [['link', { rel: 'icon', type: 'image/png', href: '/images/fish-favicon.png' }]],
 
   themeConfig: {
-    logo: {
-      light: '/images/fish-outline-day.png',
-      dark: '/images/fish-outline-night.png',
-      alt: '鱼窝深处',
-    },
+    logo: '/images/fish-favicon.png',
     nav: [
       { text: '首页', link: '/' },
       { text: '新人必读', link: '/rules' },
       { text: '常用指令', link: '/commands' },
+      { text: '钓鱼', link: '/fishing' },
+      { text: '时空乱流', link: '/dungeon' },
       { text: '组织', link: '/guild' },
     ],
 
@@ -64,7 +62,7 @@ export default defineConfig({
     sidebarMenuLabel: '菜单',
 
     footer: {
-      message: '杀丁鱼的小窝',
+      message: '杀丁鱼的小窝 · 鱼窝深处游玩手册',
       copyright: 'CC BY-NC-SA 4.0',
     },
   },
