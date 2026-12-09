@@ -2,17 +2,13 @@
 title: 特殊合成表
 ---
 
-# 特殊合成表！
+<div class="page-banner"><img src="/images/recipes/image1.png" alt="" /></div>
 
-<img src="/images/recipes/image1.png" style="width:5.77222in;height:1.14803in" alt="descript" />
+# 特殊合成表！
 
 <img src="/images/recipes/image2.png" style="width:0.66667in;height:0.66667in" alt="descript" />
 
-::: info
-
-“服里除了正常抽奖抽到的特殊道具以外，实际上还存在原版内容外的合成表！大家可以用特殊合成表合成一些比较特殊的东西！”
-
-:::
+> “服里除了正常抽奖抽到的特殊道具以外，实际上还存在原版内容外的合成表！大家可以用特殊合成表合成一些比较特殊的东西！”
 # 基础道具
 
 ## 知识之书

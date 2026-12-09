@@ -2,14 +2,13 @@
 title: 公用机器与地标
 ---
 
-# 公用机器和地标！
+<div class="page-banner"><img src="/images/machines/image1.png" alt="" /></div>
 
-<img src="/images/machines/image1.png" style="width:5.77222in;height:1.14803in" alt="" />
+# 公用机器和地标！
 
 <img src="/images/machines/image2.png" style="width:0.66667in;height:0.66667in" alt="" />
 
-“在这里记录了目前服务器里的大家建造并且开放的公用机器以及好看的建筑地标，请好好珍惜每个人的劳动成果。”
-
+> “在这里记录了目前服务器里的大家建造并且开放的公用机器以及好看的建筑地标，请好好珍惜每个人的劳动成果。”
 严格遵守以下几点就好！相信大家的素质！
 
 # 机器类

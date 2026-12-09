@@ -2,17 +2,13 @@
 title: 抽奖箱
 ---
 
-# 抽奖箱！
+<div class="page-banner"><img src="/images/crate/image1.png" alt="" /></div>
 
-<img src="/images/crate/image1.png" style="width:5.77222in;height:1.14803in" alt="descript" />
+# 抽奖箱！
 
 <img src="/images/crate/image2.png" style="width:0.66667in;height:0.66667in" alt="descript" />
 
-::: info
-
-“服务器的特色？那当然是抽奖箱！”
-
-:::
+> “服务器的特色？那当然是抽奖箱！”
 # 什么是抽奖箱？在哪买？
 
 抽奖系统算是服务器里的一个主要玩法？大家可以 <span style="color:#858585">/spawn</span> 回主城，一般都会有一个很显眼的特殊场地，在场地里找到特殊的头颅方块，然后右键互动就可以花费 1000 金币购买一个箱子！抽奖箱里基本上都是好玩 / 好用的特殊物品。

@@ -5,8 +5,10 @@ export default defineConfig({
   title: '鱼窝深处',
   description: '杀丁鱼的小窝 · 服务器官方游玩手册',
   cleanUrls: true,
+  head: [['link', { rel: 'icon', type: 'image/png', href: '/images/fish-favicon.png' }]],
 
   themeConfig: {
+    logo: '/images/fish-favicon.png',
     nav: [
       { text: '首页', link: '/' },
       { text: '新人必读', link: '/rules' },

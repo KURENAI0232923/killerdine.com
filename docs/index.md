@@ -4,6 +4,9 @@ hero:
   name: 鱼窝深处
   text: 游玩手册
   tagline: 杀丁鱼的小窝 · 服务器官方文档
+  image:
+    src: /images/fish-logo.png
+    alt: 鱼窝深处
   actions:
     - theme: brand
       text: 服务器规则

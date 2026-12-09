@@ -2,14 +2,13 @@
 title: 常用指令
 ---
 
-# 服务器常用指令！
+<div class="page-banner"><img src="/images/commands/image1.png" alt="" /></div>
 
-<img src="/images/commands/image1.png" style="width:5.77222in;height:1.14803in" alt="" />
+# 服务器常用指令！
 
 <img src="/images/commands/image2.png" style="width:0.66667in;height:0.66667in" alt="" />
 
-“这些都是我认为大家会经常用到的指令。”
-
+> “这些都是我认为大家会经常用到的指令。”
 | 指令 | 说明 |
 | --- | --- |
 | `/m /cd` | 打开服务器主菜单 GUI 界面。 |

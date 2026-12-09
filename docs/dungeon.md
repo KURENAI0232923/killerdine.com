@@ -2,9 +2,9 @@
 title: 时空乱流（副本服）
 ---
 
-# 时空乱流（副本服）
+<div class="page-banner"><img src="/images/dungeon/image1.png" alt="" /></div>
 
-<img src="/images/dungeon/image1.png" style="width:5.77222in;height:1.14803in" alt="descript" />
+# 时空乱流（副本服）
 
 # 时空乱流是什么？
 
@@ -36,11 +36,7 @@ title: 时空乱流（副本服）
 
 <img src="/images/dungeon/image4.png" style="width:0.55208in;height:0.76042in" alt="descript" />
 
-::: info
-
-“众所周知，在一个整天在虚空里飘荡的小木屋里进货是一个特别困难的事情！”
-
-:::
+> “众所周知，在一个整天在虚空里飘荡的小木屋里进货是一个特别困难的事情！”
 与这个 NPC 互动可以打开一个 GUI 页面，可以在里面购买很多打本用的补给物资，不过还是建议有条件的人在生存服提前备齐物资，因为他卖的东西真的很贵...
 
 ### 精明的管家

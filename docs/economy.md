@@ -2,17 +2,13 @@
 title: 经济系统与赚钱
 ---
 
-# 现有的经济系统！以及怎么赚钱？
+<div class="page-banner"><img src="/images/economy/image1.png" alt="" /></div>
 
-<img src="/images/economy/image1.png" style="width:5.77222in;height:1.14803in" alt="descript" />
+# 现有的经济系统！以及怎么赚钱？
 
 <img src="/images/economy/image2.png" style="width:0.66667in;height:0.66667in" alt="descript" />
 
-::: info
-
-“大家还是可以通过下面的一些方法赚钱！服里的钱除了购买抽奖箱之外还能做到在主城购买 NPC 的一些服务。 ”
-
-:::
+> “大家还是可以通过下面的一些方法赚钱！服里的钱除了购买抽奖箱之外还能做到在主城购买 NPC 的一些服务。 ”
 # 每日任务
 
 <img src="/images/economy/image3.png" style="width:3.5625in;height:2.19792in" alt="descript" />

@@ -2,9 +2,9 @@
 title: 鱼之大陆（生存服）
 ---
 
-# 鱼之大陆（生存服）
+<div class="page-banner"><img src="/images/survival/image1.png" alt="" /></div>
 
-<img src="/images/survival/image1.png" style="width:5.77222in;height:1.14803in" alt="descript" />
+# 鱼之大陆（生存服）
 
 # 生存服是什么？
 
