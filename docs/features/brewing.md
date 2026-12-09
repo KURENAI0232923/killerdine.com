@@ -6,11 +6,7 @@ title: 饮酒作乐
 
 <img src="/images/features/brewing/image1.png" style="width:0.66667in;height:0.66667in" alt="descript" />
 
-::: info
-
-“现在服里可以酿酒了！有许多各种各样功能不同的酒呢。”
-
-:::
+> “现在服里可以酿酒了！有许多各种各样功能不同的酒呢。”
 <img src="/images/features/brewing/image2.png" style="width:3.4375in;height:0.83333in" alt="descript" />
 
 # 酿酒和发酵食品

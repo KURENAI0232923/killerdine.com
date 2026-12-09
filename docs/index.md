@@ -32,7 +32,7 @@ features:
     link: /crate
     linkText: 看看奖池
   - title: 特殊合成表
-    details: 妖刀村正、蜡翼、特殊鱼竿的合成配方
+    details: 查看服里特殊的合成配方。
     link: /recipes
     linkText: 查配方
   - title: 季节与节日
@@ -41,4 +41,4 @@ features:
     linkText: 看日历
 ---
 
-这里是KURENAI，因为最近服里的人稍微有点变多，一些事情大家可能不太清楚，创建这个文档的目的，是为了让新来的还有现在的大家都更好的了解服务器里现有的一些功能！
+欢迎来到杀丁鱼的小窝！

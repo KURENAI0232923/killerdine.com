@@ -6,11 +6,7 @@ title: 季节·温度·节日
 
 <img src="/images/seasons/image1.png" style="width:0.66667in;height:0.66667in" alt="descript" />
 
-::: info
-
-“服务器存在一个沉浸感很强的节历，温度以及节日系统！”
-
-:::
+> “服务器存在一个沉浸感很强的节历，温度以及节日系统！”
 # 基本规则
 
 可以按下 Tab 键打开玩家列表，可以看到在玩家列表顶部有一行实时信息条：

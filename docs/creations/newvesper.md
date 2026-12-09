@@ -2,9 +2,9 @@
 title: 新苍夕
 ---
 
-<img src="/images/creations/newvesper/image1.png" style="width:5.77222in;height:1.14803in" alt="descript" />
+<div class="page-banner"><img src="/images/creations/newvesper/image1.png" alt="" /></div>
 
-**# 新苍夕**
+# 新苍夕
 
 *雪脊上浮着不落的夕阳*
 

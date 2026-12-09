@@ -62,7 +62,7 @@ export default defineConfig({
     sidebarMenuLabel: '菜单',
 
     footer: {
-      message: '杀丁鱼的小窝 · 鱼窝深处游玩手册',
+      message: '杀丁鱼的小窝',
       copyright: 'CC BY-NC-SA 4.0',
     },
   },
