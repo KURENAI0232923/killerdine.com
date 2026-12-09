@@ -2,6 +2,7 @@
 import DefaultTheme from 'vitepress/theme'
 import { useData } from 'vitepress'
 import HomePage from './HomePage.vue'
+import DocLightbox from './DocLightbox.vue'
 
 const { frontmatter } = useData()
 </script>
@@ -12,4 +13,5 @@ const { frontmatter } = useData()
       <HomePage />
     </template>
   </DefaultTheme.Layout>
+  <DocLightbox />
 </template>

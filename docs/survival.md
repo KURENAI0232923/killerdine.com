@@ -14,7 +14,7 @@ title: 鱼之大陆（生存服）
 
 鱼之大陆没有末地维度。
 
-输入 <span style="color:#858585">/spawn</span> 可以回到生存服的主城，也就是鱼之乡。
+输入 `/spawn` 可以回到生存服的主城，也就是鱼之乡。
 
 <img src="/images/survival/image2.png" style="width:5.77222in;height:5.73348in" alt="descript" />
 

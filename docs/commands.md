@@ -9,10 +9,11 @@ title: 常用指令
 <img src="/images/commands/image2.png" style="width:0.66667in;height:0.66667in" alt="" />
 
 > “这些都是我认为大家会经常用到的指令。”
+
 | 指令 | 说明 |
 | --- | --- |
-| `/m /cd` | 打开服务器主菜单 GUI 界面。 |
-| `/server /kuafu` | 打开跨服 GUI 界面，前往其他服务器。 |
+| `/m` `/cd` | 打开服务器主菜单 GUI 界面。 |
+| `/server` `/kuafu` | 打开跨服 GUI 界面，前往其他服务器。 |
 
 如果想要设置一个Warp点，可以找管理帮忙设置，但是要确保这个地方真的有用而且能让大家都用得上哦...
 
