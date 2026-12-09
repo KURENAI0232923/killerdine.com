@@ -8,13 +8,15 @@ export default defineConfig({
   head: [['link', { rel: 'icon', type: 'image/png', href: '/images/fish-favicon.png' }]],
 
   themeConfig: {
-    logo: '/images/fish-favicon.png',
+    logo: {
+      light: '/images/fish-outline-day.png',
+      dark: '/images/fish-outline-night.png',
+      alt: '鱼窝深处',
+    },
     nav: [
       { text: '首页', link: '/' },
       { text: '新人必读', link: '/rules' },
       { text: '常用指令', link: '/commands' },
-      { text: '钓鱼', link: '/fishing' },
-      { text: '时空乱流', link: '/dungeon' },
       { text: '组织', link: '/guild' },
     ],
 
