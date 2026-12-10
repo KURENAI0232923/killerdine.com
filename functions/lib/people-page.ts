@@ -115,19 +115,19 @@ export function renderPeoplePage(nonce: string) {
               <p>服务器里特殊道具财产收集最多的玩家。</p>
             </div>
           </article>
-          <article class="profile">
+          <article class="profile kfc-profile">
             <h3>KFC_VIVO50_ <span>和她的猫</span></h3>
             <div class="profile-body">
               <p class="known">目前可知晓的情报</p>
               <p>本人很少出现在服务器里。大多数时候都只能看到她养的 AI <em>Cute_maomao</em> 活跃着。<em><s>不过猫猫说话贱兮兮的</s></em></p>
             </div>
+            <figure class="chapter-figure">
+              <button class="portrait-button" type="button" aria-label="查看 KFC_VIVO50_ 和她的猫原图">
+                <img src="${peopleAssets.image2}" alt="KFC_VIVO50_ 和她的猫" loading="lazy">
+              </button>
+            </figure>
           </article>
         </div>
-        <figure class="chapter-figure tall secondary-figure" data-speed="0.18">
-          <button class="portrait-button" type="button" aria-label="查看 KFC_VIVO50_ 和她的猫原图">
-            <img src="${peopleAssets.image2}" alt="KFC_VIVO50_ 和她的猫" loading="lazy">
-          </button>
-        </figure>
       </div>
     </section>
 

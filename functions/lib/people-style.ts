@@ -180,8 +180,8 @@ img { display: block; max-width: 100%; }
 }
 .portrait-button img {
   width: 100%;
-  border: 1px solid #222;
-  box-shadow: 10px 20px 45px rgba(0,0,0,.3);
+  border: 0;
+  box-shadow: none;
   transition: transform 240ms ease-out, filter 240ms ease-out;
 }
 .portrait-button:hover img { transform: translateY(-4px); filter: brightness(1.06); }
@@ -234,6 +234,13 @@ img { display: block; max-width: 100%; }
 }
 .profile h3 span { display: block; margin-top: 8px; color: var(--muted); font-size: 14px; font-weight: 400; letter-spacing: 0; }
 .profile-body { max-width: 65ch; font-size: 17px; line-height: 1.85; }
+.kfc-profile {
+  grid-template-columns: minmax(160px, .46fr) minmax(0, 1fr) minmax(190px, .52fr);
+  gap: 32px;
+  align-items: center;
+  padding-left: 0;
+}
+.kfc-profile .chapter-figure { width: 100%; margin: 0; }
 .profile-body p { margin: 0 0 14px; }
 .profile-body p:last-child { margin-bottom: 0; }
 .profile-role { color: var(--muted); }
@@ -253,8 +260,6 @@ img { display: block; max-width: 100%; }
 .strike { opacity: .72; }
 .chapter-figure { margin: 0 0 88px; }
 .chapter-figure.wide { width: 66%; }
-.chapter-figure.tall { width: 34%; margin-left: auto; }
-.secondary-figure { margin-top: 80px; }
 .old-profile { display: block; padding-left: 0; }
 .chapter-figure figcaption,
 .hero-portrait figcaption {
@@ -349,6 +354,11 @@ export const peopleResponsiveStyle = String.raw`
   .chapter-heading { gap: 36px; margin-bottom: 64px; }
   .profile { gap: 32px; }
   .profile:nth-child(even) { padding-left: 6%; }
+  .kfc-profile {
+    grid-template-columns: minmax(130px, .42fr) minmax(0, 1fr) minmax(160px, .48fr);
+    gap: 24px;
+    padding-left: 0;
+  }
   .chapter-figure.wide { width: 78%; }
   .old-grid { gap: 6%; }
 }
@@ -384,6 +394,7 @@ export const peopleResponsiveStyle = String.raw`
   .profile { display: block; padding-block: 32px; }
   .profile:nth-child(even) { padding-left: 0; }
   .profile h3 { margin-bottom: 20px; font-size: 27px; }
+  .kfc-profile .chapter-figure { width: min(68%, 280px); margin: 32px auto 0; }
   .profile-body { font-size: 16px; line-height: 1.85; }
   .profile-quote { font-size: 18px; }
   .chapter-figure { margin-bottom: 56px; }
