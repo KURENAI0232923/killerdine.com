@@ -87,35 +87,39 @@ export function renderPeoplePage(nonce: string) {
           </div>
           <p class="chapter-intro">在这里出现的玩家都已经在询问后获取本人同意，陪着服务器熬过无数个日夜的玩家们，在此由衷感谢。</p>
         </div>
-        <figure class="chapter-figure wide" data-speed="0.14">
-          <button class="portrait-button" type="button" aria-label="查看远古老资历玩家合影原图">
-            <img src="${peopleAssets.image1}" alt="远古老资历玩家的合影" loading="lazy">
-          </button>
-          <figcaption><s>黑色三连星（？）</s> 服务器从开荒时期就出现的古老存在……</figcaption>
-        </figure>
         <div class="profile-list">
-          <article class="profile">
-            <h3>LonelyMozy</h3>
-            <div class="profile-body">
-              <p class="known">目前可知晓的情报</p>
-              <p>曾经服务器里通过绝本次数最多之人，实力依旧强大。<em><s>史上最强</s></em></p>
+          <div class="ancient-grid">
+            <div class="ancient-entries">
+              <article class="profile">
+                <h3>LonelyMozy</h3>
+                <div class="profile-body">
+                  <p class="known">目前可知晓的情报</p>
+                  <p>曾经服务器里通过绝本次数最多之人，实力依旧强大。<em><s>史上最强</s></em></p>
+                </div>
+              </article>
+              <article class="profile">
+                <h3>_Ailamiya_</h3>
+                <div class="profile-body">
+                  <p class="known">目前可知晓的情报</p>
+                  <p>在服务器里建造了最多生电机器的玩家。</p>
+                </div>
+              </article>
+              <article class="profile">
+                <h3>Flipped_H</h3>
+                <div class="profile-body">
+                  <p class="known">目前可知晓的情报</p>
+                  <p>服务器里特殊道具财产收集最多的玩家。</p>
+                </div>
+              </article>
             </div>
-          </article>
-          <article class="profile">
-            <h3>_Ailamiya_</h3>
-            <div class="profile-body">
-              <p class="known">目前可知晓的情报</p>
-              <p>在服务器里建造了最多生电机器的玩家。</p>
-            </div>
-          </article>
-          <article class="profile">
-            <h3>Flipped_H</h3>
-            <div class="profile-body">
-              <p class="known">目前可知晓的情报</p>
-              <p>服务器里特殊道具财产收集最多的玩家。</p>
-            </div>
-          </article>
-          <article class="profile kfc-profile">
+            <figure class="chapter-figure ancient-group" data-speed="0.14">
+              <button class="portrait-button" type="button" aria-label="查看远古老资历玩家合影原图">
+                <img src="${peopleAssets.image1}" alt="远古老资历玩家的合影" loading="lazy">
+              </button>
+              <figcaption><s>黑色三连星（？）</s> 服务器从开荒时期就出现的古老存在……</figcaption>
+            </figure>
+          </div>
+          <article class="profile kfc-profile media-profile">
             <h3>KFC_VIVO50_ <span>和她的猫</span></h3>
             <div class="profile-body">
               <p class="known">目前可知晓的情报</p>
@@ -139,21 +143,19 @@ export function renderPeoplePage(nonce: string) {
             <h2 id="veteran-title">老资历</h2>
           </div>
         </div>
-        <div class="old-grid">
-          <div class="profile-list">
-            <article class="profile old-profile">
-              <h3>Mumu_acheder</h3>
-              <div class="profile-body">
-                <p class="known">目前可知晓的情报</p>
-                <p>算是现在服里建造了最多公开机器的玩家？似乎经常和 <a href="https://docs.qq.com/aio/DVk9peHpuWGpLdHV1?p=mHvYSzZ2UwQmsh5XfREqyJ&amp;client_hint=0#MIypNCxrgEuSXlyWMCtLn9" target="_blank" rel="noreferrer"><strong>某个人</strong></a> 一起结伴出现。</p>
-              </div>
-            </article>
-          </div>
-          <figure class="chapter-figure" data-speed="0.2">
-            <button class="portrait-button" type="button" aria-label="查看 Mumu_acheder 的角色形象原图">
-              <img src="${peopleAssets.image3}" alt="Mumu_acheder 的角色形象" loading="lazy">
-            </button>
-          </figure>
+        <div class="profile-list">
+          <article class="profile media-profile">
+            <h3>Mumu_acheder</h3>
+            <div class="profile-body">
+              <p class="known">目前可知晓的情报</p>
+              <p>算是现在服里建造了最多公开机器的玩家？似乎经常和 <a href="https://docs.qq.com/aio/DVk9peHpuWGpLdHV1?p=mHvYSzZ2UwQmsh5XfREqyJ&amp;client_hint=0#MIypNCxrgEuSXlyWMCtLn9" target="_blank" rel="noreferrer"><strong>某个人</strong></a> 一起结伴出现。</p>
+            </div>
+            <figure class="chapter-figure" data-speed="0.2">
+              <button class="portrait-button" type="button" aria-label="查看 Mumu_acheder 的角色形象原图">
+                <img src="${peopleAssets.image3}" alt="Mumu_acheder 的角色形象" loading="lazy">
+              </button>
+            </figure>
+          </article>
         </div>
       </div>
     </section>
@@ -166,32 +168,30 @@ export function renderPeoplePage(nonce: string) {
             <h2 id="middle-title">中资历</h2>
           </div>
         </div>
-        <div class="middle-gallery">
-          <figure class="chapter-figure" data-speed="0.16">
-            <button class="portrait-button" type="button" aria-label="查看 Fall_MeL 的角色形象原图">
-              <img src="${peopleAssets.image4}" alt="Fall_MeL 的角色形象" loading="lazy">
-            </button>
-          </figure>
-          <figure class="chapter-figure" data-speed="0.24">
-            <button class="portrait-button" type="button" aria-label="查看 Alcoholight 的角色形象原图">
-              <img src="${peopleAssets.image5}" alt="Alcoholight 的角色形象" loading="lazy">
-            </button>
-          </figure>
-        </div>
         <div class="profile-list">
-          <article class="profile">
+          <article class="profile media-profile">
             <h3>Fall_MeL</h3>
             <div class="profile-body">
               <p class="known">目前可知晓的情报</p>
               <p>目前和 <strong>Alcoholight</strong> 一起生活在史莱姆平原。打本很厉害……超越了 <a href="https://docs.qq.com/aio/DVk9peHpuWGpLdHV1?p=mHvYSzZ2UwQmsh5XfREqyJ&amp;client_hint=0#hQFhTq9ZeikgxoqTbxzMy9" target="_blank" rel="noreferrer"><strong>某个人</strong></a> 成为目前服务器里通过绝本次数最多之人。<em><s>现代最强<br>喜欢玩某美食类网页塔防游戏</s></em></p>
             </div>
+            <figure class="chapter-figure" data-speed="0.16">
+              <button class="portrait-button" type="button" aria-label="查看 Fall_MeL 的角色形象原图">
+                <img src="${peopleAssets.image4}" alt="Fall_MeL 的角色形象" loading="lazy">
+              </button>
+            </figure>
           </article>
-          <article class="profile">
+          <article class="profile media-profile">
             <h3>Alcoholight</h3>
             <div class="profile-body">
               <p class="known">目前可知晓的情报</p>
               <p>目前和 <strong>Fall_MeL</strong> 一起生活在史莱姆平原。非常擅长做菜和把菜喂给别人（？）</p>
             </div>
+            <figure class="chapter-figure" data-speed="0.24">
+              <button class="portrait-button" type="button" aria-label="查看 Alcoholight 的角色形象原图">
+                <img src="${peopleAssets.image5}" alt="Alcoholight 的角色形象" loading="lazy">
+              </button>
+            </figure>
           </article>
         </div>
       </div>

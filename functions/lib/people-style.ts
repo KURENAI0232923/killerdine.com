@@ -234,13 +234,32 @@ img { display: block; max-width: 100%; }
 }
 .profile h3 span { display: block; margin-top: 8px; color: var(--muted); font-size: 14px; font-weight: 400; letter-spacing: 0; }
 .profile-body { max-width: 65ch; font-size: 17px; line-height: 1.85; }
-.kfc-profile {
+.media-profile {
   grid-template-columns: minmax(160px, .46fr) minmax(0, 1fr) minmax(190px, .52fr);
   gap: 32px;
   align-items: center;
   padding-left: 0;
 }
-.kfc-profile .chapter-figure { width: 100%; margin: 0; }
+.media-profile .chapter-figure { width: 100%; margin: 0; }
+.media-profile .portrait-button { display: flex; justify-content: center; align-items: center; }
+.media-profile .portrait-button img { width: auto; max-width: 100%; max-height: 340px; }
+.ancient-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.35fr) minmax(260px, .65fr);
+  gap: 56px;
+  align-items: center;
+  border-bottom: 1px solid var(--line);
+}
+.ancient-entries .profile {
+  grid-template-columns: minmax(145px, .65fr) minmax(0, 1fr);
+  gap: 28px;
+  padding-block: 32px;
+}
+.ancient-entries .profile:nth-child(even) { padding-left: 8%; }
+.ancient-entries .profile:last-child { border-bottom: 0; }
+.ancient-group { width: 100%; margin: 0; padding-block: 32px; }
+.ancient-group .portrait-button img { width: 100%; max-height: 340px; object-fit: contain; }
+.ancient-group figcaption { max-width: 38ch; margin-inline: auto; }
 .profile-body p { margin: 0 0 14px; }
 .profile-body p:last-child { margin-bottom: 0; }
 .profile-role { color: var(--muted); }
@@ -259,8 +278,6 @@ img { display: block; max-width: 100%; }
 .profile a { text-decoration-thickness: 1px; text-underline-offset: 4px; }
 .strike { opacity: .72; }
 .chapter-figure { margin: 0 0 88px; }
-.chapter-figure.wide { width: 66%; }
-.old-profile { display: block; padding-left: 0; }
 .chapter-figure figcaption,
 .hero-portrait figcaption {
   margin-top: 12px;
@@ -268,22 +285,6 @@ img { display: block; max-width: 100%; }
   font-size: 12px;
   line-height: 1.5;
 }
-.old-grid {
-  display: grid;
-  grid-template-columns: minmax(0, .85fr) minmax(300px, .55fr);
-  gap: 9%;
-  align-items: start;
-}
-.old-grid .chapter-figure { width: 100%; margin: 72px 0 0; }
-.middle-gallery {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 7%;
-  align-items: start;
-  margin: 0 7% 88px 0;
-}
-.middle-gallery .chapter-figure { width: 100%; margin: 0; }
-.middle-gallery .chapter-figure:nth-child(2) { margin-top: 104px; }
 .newcomers {
   padding-block: 104px 72px;
 }
@@ -354,13 +355,14 @@ export const peopleResponsiveStyle = String.raw`
   .chapter-heading { gap: 36px; margin-bottom: 64px; }
   .profile { gap: 32px; }
   .profile:nth-child(even) { padding-left: 6%; }
-  .kfc-profile {
+  .media-profile {
     grid-template-columns: minmax(130px, .42fr) minmax(0, 1fr) minmax(160px, .48fr);
     gap: 24px;
     padding-left: 0;
   }
-  .chapter-figure.wide { width: 78%; }
-  .old-grid { gap: 6%; }
+  .ancient-grid { grid-template-columns: minmax(0, 1.25fr) minmax(220px, .75fr); gap: 32px; }
+  .ancient-entries .profile { grid-template-columns: minmax(120px, .55fr) minmax(0, 1fr); gap: 20px; }
+  .ancient-entries .profile:nth-child(even) { padding-left: 0; }
 }
 
 @media (max-width: 700px) {
@@ -394,15 +396,13 @@ export const peopleResponsiveStyle = String.raw`
   .profile { display: block; padding-block: 32px; }
   .profile:nth-child(even) { padding-left: 0; }
   .profile h3 { margin-bottom: 20px; font-size: 27px; }
-  .kfc-profile .chapter-figure { width: min(68%, 280px); margin: 32px auto 0; }
+  .media-profile .chapter-figure { width: min(68%, 280px); margin: 32px auto 0; }
+  .ancient-grid { display: flex; flex-direction: column; gap: 0; }
+  .ancient-entries { width: 100%; }
+  .ancient-group { width: min(88%, 420px); margin: 36px auto; padding: 0; }
   .profile-body { font-size: 16px; line-height: 1.85; }
   .profile-quote { font-size: 18px; }
   .chapter-figure { margin-bottom: 56px; }
-  .chapter-figure.wide { width: 100%; }
-  .old-grid { display: flex; flex-direction: column; }
-  .old-grid .chapter-figure { width: 58%; margin: 0 0 48px auto; order: -1; }
-  .middle-gallery { gap: 16px; margin: 0 0 56px; }
-  .middle-gallery .chapter-figure:nth-child(2) { margin-top: 56px; }
   .newcomers { padding-block: 72px 48px; }
   .newcomers-inner { display: block; }
   .newcomers-inner > div + div { margin-top: 32px; }
