@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import { useData } from 'vitepress'
 import RainGlass from './RainGlass.vue'
+import KonamiGate from './KonamiGate.vue'
 
 const { isDark } = useData()
 
@@ -16,6 +17,7 @@ const directory = [
 
 <template>
   <div class="fish-home-page">
+    <KonamiGate />
     <section class="home-hero" aria-labelledby="home-title">
       <div class="hero-background" aria-hidden="true" />
       <div class="hero-scrim" aria-hidden="true" />
