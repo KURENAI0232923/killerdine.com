@@ -1,0 +1,15 @@
+{
+  "name": "killerdine",
+  "main": "worker/index.ts",
+  "compatibility_date": "2026-12-07",
+  "assets": {
+    "directory": "./docs/.vitepress/dist",
+    "binding": "ASSETS",
+    "run_worker_first": [
+      "/api/hidden-unlock",
+      "/api/hidden-unlock/",
+      "/hidden",
+      "/hidden/*"
+    ]
+  }
+}
